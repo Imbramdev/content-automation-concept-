@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  /* App chrome palette — hex only (html-to-image mishandles oklch). */
+  --bg: #08080a;
+  --panel: #0e0e11;
+  --panel-2: #131317;
+  --border: #232329;
+  --fg: #fafafa;
+  --muted: #8a8a8e;
+  --accent: #4ade80;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+body {
+  font-family: var(--font-geist-sans), -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, sans-serif;
+}
+
+/* Slim, dark scrollbars for the panels. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2a2a31 transparent;
+}
+*::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+*::-webkit-scrollbar-thumb {
+  background: #2a2a31;
+  border-radius: 9999px;
+}
